@@ -831,8 +831,7 @@
     });
 
     // === LIVE GOOGLE DRIVE AUTO-SYNC ===
-    const DRIVE_FOLDER_ID = '1Kf9aUU1ChauuQEdjwEbOe-9KpFaPqpvA';
-    const DRIVE_API_KEY = 'AIzaSyBg8KBq9TGzkV2p3cAa5zih2P0ugzjGaYA';
+    const DRIVE_FOLDER_ID = 
 
     const FALLBACK_ACCENTS = [
       'from-coral/60 via-zinc-900/80 to-studio',
